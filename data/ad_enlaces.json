@@ -1,0 +1,570 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "Variables de entrada y variable objetivo",
+   "a": "1-variables-de-entrada-y-variable-objetivo",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Correlaciones lineales",
+   "a": "2-correlaciones-lineales",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Relaciones no lineales",
+   "a": "3-relaciones-no-lineales",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Categorizar y codificar las variables",
+   "a": "4-categorizar-y-codificar-las-variables",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Transformaciones según la distribución",
+   "a": "5-transformaciones-según-la-distribución",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Seleccionar las variables más explicativas",
+   "a": "6-seleccionar-las-variables-más-explicativas",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "El documento de variables",
+   "a": "7-el-documento-de-variables",
+   "p": "ud01-correlaciones/ud01-teoria",
+   "n": "7"
+  },
+  "2.1": {
+   "t": "Por qué reducir la dimensión",
+   "a": "1-por-qué-reducir-la-dimensión",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Análisis de componentes principales (PCA)",
+   "a": "2-análisis-de-componentes-principales-pca",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "t-SNE: mapas para mirar",
+   "a": "3-t-sne-mapas-para-mirar",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Autocodificadores",
+   "a": "4-autocodificadores",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Una copia del conjunto transformada",
+   "a": "5-una-copia-del-conjunto-transformada",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Reducir dentro del entrenamiento",
+   "a": "6-reducir-dentro-del-entrenamiento",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Documentar la reducción",
+   "a": "7-documentar-la-reducción",
+   "p": "ud02-reduccion-dimension/ud02-teoria",
+   "n": "7"
+  },
+  "3.1": {
+   "t": "Un gráfico para cada pregunta",
+   "a": "1-un-gráfico-para-cada-pregunta",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Verificar correlaciones con gráficos",
+   "a": "2-verificar-correlaciones-con-gráficos",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "Verificar transformaciones y reducciones",
+   "a": "3-verificar-transformaciones-y-reducciones",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Buenas prácticas",
+   "a": "4-buenas-prácticas",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "El informe de gráficas",
+   "a": "5-el-informe-de-gráficas",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Presentar al equipo",
+   "a": "6-presentar-al-equipo",
+   "p": "ud03-visualizar/ud03-teoria",
+   "n": "6"
+  },
+  "4.1": {
+   "t": "Del problema al diseño",
+   "a": "1-del-problema-al-diseño",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "Árboles de decisión y bosques aleatorios",
+   "a": "2-árboles-de-decisión-y-bosques-aleatorios",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Máquinas de soporte vectorial",
+   "a": "3-máquinas-de-soporte-vectorial",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "K-medias y mezclas de gaussianas",
+   "a": "4-k-medias-y-mezclas-de-gaussianas",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Redes neuronales",
+   "a": "5-redes-neuronales",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Elegir la técnica a partir del análisis",
+   "a": "6-elegir-la-técnica-a-partir-del-análisis",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "6"
+  },
+  "4.7": {
+   "t": "Ensayar: experimentos con hiperparámetros",
+   "a": "7-ensayar-experimentos-con-hiperparámetros",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "7"
+  },
+  "4.8": {
+   "t": "Elegir las métricas",
+   "a": "8-elegir-las-métricas",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "8"
+  },
+  "4.9": {
+   "t": "Evaluar y decidir: rediseñar o empezar de cero",
+   "a": "9-evaluar-y-decidir-rediseñar-o-empezar-de-cero",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "9"
+  },
+  "4.10": {
+   "t": "Código comentado y documentación",
+   "a": "10-código-comentado-y-documentación",
+   "p": "ud04-disenar-modelos/ud04-teoria",
+   "n": "10"
+  },
+  "5.1": {
+   "t": "El subconjunto de test",
+   "a": "1-el-subconjunto-de-test",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "1"
+  },
+  "5.2": {
+   "t": "Entrenamiento y validación",
+   "a": "2-entrenamiento-y-validación",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "2"
+  },
+  "5.3": {
+   "t": "Validación cruzada",
+   "a": "3-validación-cruzada",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "3"
+  },
+  "5.4": {
+   "t": "Cuándo parar y qué versión guardar",
+   "a": "4-cuándo-parar-y-qué-versión-guardar",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "4"
+  },
+  "5.5": {
+   "t": "Evaluar con el test: media y varianza",
+   "a": "5-evaluar-con-el-test-media-y-varianza",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "5"
+  },
+  "5.6": {
+   "t": "Comparar rendimiento y robustez",
+   "a": "6-comparar-rendimiento-y-robustez",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "6"
+  },
+  "5.7": {
+   "t": "El informe de evaluación",
+   "a": "7-el-informe-de-evaluación",
+   "p": "ud05-evaluar-modelos/ud05-teoria",
+   "n": "7"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Correlaciones lineales",
+   "a": "práctica-11--correlaciones-lineales",
+   "p": "ud01-correlaciones/ud01-practicas"
+  },
+  "1.2": {
+   "t": "Relaciones no lineales",
+   "a": "práctica-12--relaciones-no-lineales",
+   "p": "ud01-correlaciones/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Codificar y transformar",
+   "a": "práctica-13--codificar-y-transformar",
+   "p": "ud01-correlaciones/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Seleccionar las variables",
+   "a": "práctica-14--seleccionar-las-variables",
+   "p": "ud01-correlaciones/ud01-practicas"
+  },
+  "1.P": {
+   "t": "El documento de variables",
+   "a": "tarea-del-proyecto--el-documento-de-variables",
+   "p": "ud01-correlaciones/ud01-practicas"
+  },
+  "2.1": {
+   "t": "PCA paso a paso",
+   "a": "práctica-21--pca-paso-a-paso",
+   "p": "ud02-reduccion-dimension/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Mapas con t-SNE",
+   "a": "práctica-22--mapas-con-t-sne",
+   "p": "ud02-reduccion-dimension/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Un autocodificador",
+   "a": "práctica-23--un-autocodificador",
+   "p": "ud02-reduccion-dimension/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Reducir dentro de la canalización",
+   "a": "práctica-24--reducir-dentro-de-la-canalización",
+   "p": "ud02-reduccion-dimension/ud02-practicas"
+  },
+  "2.P": {
+   "t": "Variables latentes de las personas",
+   "a": "tarea-del-proyecto--variables-latentes-de-las-personas",
+   "p": "ud02-reduccion-dimension/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Gráficas que verifican correlaciones",
+   "a": "práctica-31--gráficas-que-verifican-correlaciones",
+   "p": "ud03-visualizar/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Gráficas de transformaciones y reducción",
+   "a": "práctica-32--gráficas-de-transformaciones-y-reducción",
+   "p": "ud03-visualizar/ud03-practicas"
+  },
+  "3.3": {
+   "t": "El informe de gráficas",
+   "a": "práctica-33--el-informe-de-gráficas",
+   "p": "ud03-visualizar/ud03-practicas"
+  },
+  "3.P": {
+   "t": "La presentación al equipo",
+   "a": "tarea-del-proyecto--la-presentación-al-equipo",
+   "p": "ud03-visualizar/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Líneas base y un primer árbol",
+   "a": "práctica-41--líneas-base-y-un-primer-árbol",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Bosques y potenciado",
+   "a": "práctica-42--bosques-y-potenciado",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.3": {
+   "t": "SVM para el vaciado",
+   "a": "práctica-43--svm-para-el-vaciado",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Redes neuronales",
+   "a": "práctica-44--redes-neuronales",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.5": {
+   "t": "Agrupar personas: k-medias y mezclas de gaussianas",
+   "a": "práctica-45--agrupar-personas-k-medias-y-mezclas-de-gaussianas",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.6": {
+   "t": "Métricas y decisión",
+   "a": "práctica-46--métricas-y-decisión",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "4.P": {
+   "t": "El catálogo de modelos",
+   "a": "tarea-del-proyecto--el-catálogo-de-modelos",
+   "p": "ud04-disenar-modelos/ud04-practicas"
+  },
+  "5.1": {
+   "t": "Test, entrenamiento y validación",
+   "a": "práctica-51--test-entrenamiento-y-validación",
+   "p": "ud05-evaluar-modelos/ud05-practicas"
+  },
+  "5.2": {
+   "t": "Validación cruzada",
+   "a": "práctica-52--validación-cruzada",
+   "p": "ud05-evaluar-modelos/ud05-practicas"
+  },
+  "5.3": {
+   "t": "Parada temprana y versión guardada",
+   "a": "práctica-53--parada-temprana-y-versión-guardada",
+   "p": "ud05-evaluar-modelos/ud05-practicas"
+  },
+  "5.4": {
+   "t": "Evaluación final con el test",
+   "a": "práctica-54--evaluación-final-con-el-test",
+   "p": "ud05-evaluar-modelos/ud05-practicas"
+  },
+  "5.P": {
+   "t": "El informe de evaluación",
+   "a": "tarea-del-proyecto--el-informe-de-evaluación",
+   "p": "ud05-evaluar-modelos/ud05-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1",
+   "1.2"
+  ],
+  "1.2": [
+   "1.3"
+  ],
+  "1.3": [
+   "1.4",
+   "1.5"
+  ],
+  "1.4": [
+   "1.6"
+  ],
+  "1.P": [
+   "1.7"
+  ],
+  "2.1": [
+   "2.1",
+   "2.2"
+  ],
+  "2.2": [
+   "2.3"
+  ],
+  "2.3": [
+   "2.4",
+   "2.5"
+  ],
+  "2.4": [
+   "2.6"
+  ],
+  "2.P": [
+   "2.5",
+   "2.7"
+  ],
+  "3.1": [
+   "3.1",
+   "3.2"
+  ],
+  "3.2": [
+   "3.3"
+  ],
+  "3.3": [
+   "3.4",
+   "3.5"
+  ],
+  "3.P": [
+   "3.6"
+  ],
+  "4.1": [
+   "4.1",
+   "4.2"
+  ],
+  "4.2": [
+   "4.2",
+   "4.7"
+  ],
+  "4.3": [
+   "4.3",
+   "4.6"
+  ],
+  "4.4": [
+   "4.5",
+   "4.7"
+  ],
+  "4.5": [
+   "4.4",
+   "4.8"
+  ],
+  "4.6": [
+   "4.8",
+   "4.9"
+  ],
+  "4.P": [
+   "4.10"
+  ],
+  "5.1": [
+   "5.1",
+   "5.2"
+  ],
+  "5.2": [
+   "5.3"
+  ],
+  "5.3": [
+   "5.4"
+  ],
+  "5.4": [
+   "5.5",
+   "5.6"
+  ],
+  "5.P": [
+   "5.7"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1"
+  ],
+  "1.2": [
+   "1.1"
+  ],
+  "1.3": [
+   "1.2"
+  ],
+  "1.4": [
+   "1.3"
+  ],
+  "1.5": [
+   "1.3"
+  ],
+  "1.6": [
+   "1.4"
+  ],
+  "1.7": [
+   "1.P"
+  ],
+  "2.1": [
+   "2.1"
+  ],
+  "2.2": [
+   "2.1"
+  ],
+  "2.3": [
+   "2.2"
+  ],
+  "2.4": [
+   "2.3"
+  ],
+  "2.5": [
+   "2.3",
+   "2.P"
+  ],
+  "2.6": [
+   "2.4"
+  ],
+  "2.7": [
+   "2.P"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.1"
+  ],
+  "3.3": [
+   "3.2"
+  ],
+  "3.4": [
+   "3.3"
+  ],
+  "3.5": [
+   "3.3"
+  ],
+  "3.6": [
+   "3.P"
+  ],
+  "4.1": [
+   "4.1"
+  ],
+  "4.2": [
+   "4.1",
+   "4.2"
+  ],
+  "4.7": [
+   "4.2",
+   "4.4"
+  ],
+  "4.3": [
+   "4.3"
+  ],
+  "4.6": [
+   "4.3"
+  ],
+  "4.5": [
+   "4.4"
+  ],
+  "4.4": [
+   "4.5"
+  ],
+  "4.8": [
+   "4.5",
+   "4.6"
+  ],
+  "4.9": [
+   "4.6"
+  ],
+  "4.10": [
+   "4.P"
+  ],
+  "5.1": [
+   "5.1"
+  ],
+  "5.2": [
+   "5.1"
+  ],
+  "5.3": [
+   "5.2"
+  ],
+  "5.4": [
+   "5.3"
+  ],
+  "5.5": [
+   "5.4"
+  ],
+  "5.6": [
+   "5.4"
+  ],
+  "5.7": [
+   "5.P"
+  ]
+ }
+}

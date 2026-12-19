@@ -1,0 +1,46 @@
+# Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE)
+# Módulo 5134 · Diseño y evaluación de modelos basados en aprendizaje automático · 9 ECTS · 75 horas
+# Texto literal del Real Decreto 183/2026, de 11 de marzo (BOE-A-2026-5869) (BOE-A-2026-5869).
+# https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5869
+RA1:
+  titulo: "Colabora en la búsqueda de correlaciones entre las variables, utilizando herramientas que incorporan técnicas de la estadística y el aprendizaje automático, con anterioridad al diseño y entrenamiento de modelos."
+  ce:
+    a: "Se han buscado correlaciones entre variables, tanto lineales como no lineales, aplicando técnicas de la estadística y del aprendizaje automático (Machine Learning, –ML–)."
+    b: "Se han aplicado procedimientos de categorización y codificación de las variables tales como mapas de bits (one-hot vectors) u otros, mediante software o herramientas."
+    c: "Se han aplicado las transformaciones matemáticas necesarias para cada caso, teniendo en cuenta la distribución de sus valores dentro del conjunto de datos."
+    d: "Se han seleccionado las variables de entrada más explicativas considerando aquellas que tienen mayor correlación con las variables de salida o variables objetivo."
+    e: "Se ha redactado un documento, describiendo las variables tanto de entrada como de salida y las correlaciones encontradas, para tomar decisiones durante el diseño de los modelos."
+RA2:
+  titulo: "Aplica la reducción de la dimensión de las muestras de los conjuntos de datos, usando la programación o herramientas software, para obtener una representación de los mismos mediante variables latentes."
+  ce:
+    a: "Se han utilizado técnicas de reducción de la dimensión, tales como análisis de componentes principales –PCA–, t-SNE, autocodificadores (autoencoders) basados en redes neuronales y otras."
+    b: "Se han programado métodos y procedimientos, que realizan la reducción de la dimensión de las muestras, creando una copia del conjunto de datos con las transformaciones ya aplicadas."
+    c: "Se han aplicado transformaciones durante el entrenamiento, antes de que las muestras se utilicen como entrada a los modelos para su entrenamiento y evaluación."
+    d: "Se ha documentado el trabajo realizado, indicando: técnicas de reducción aplicadas, valores concretos de los parámetros de configuración de cada técnica y resultados obtenidos."
+RA3:
+  titulo: "Representa los datos gráficamente, para corroborar visualmente las correlaciones encontradas, verificando la reducción de la dimensión aplicada sobre el conjunto de datos con los que se esté trabajando."
+  ce:
+    a: "Se han generado las gráficas, escribiendo programas al efecto, utilizando varias representaciones, verificando tanto las correlaciones encontradas como las transformaciones aplicadas."
+    b: "Se ha elaborado la información recogida mediante gráficas, usando medios didácticos tales como diapositivas o infografías, organizándola para presentarla al equipo de trabajo, para sacar conclusiones de manera colectiva."
+    c: "Se han recogido las gráficas en un informe, presentándolas en formatos tales como histogramas, mapas de dispersión y otras técnicas de representación."
+    d: "Se ha explicado la obtención de las gráficas, aportando una valoración de cada una, y los aspectos cualitativos tales como la correlación entre las variables latentes fruto de las transformaciones y/o reducciones y las variables salida."
+RA4:
+  titulo: "Colabora en el diseño de modelos basados en aprendizaje automático (machine learning –ML–), seleccionando, ensayando y evaluando técnicas, modelos, parámetros y métricas, para aplicarlos sobre el conjunto de datos con el objeto de abordar el problema planteado según su tipo de regresión o de clasificación."
+  ce:
+    a: "Se han elegido las técnicas de aprendizaje automático, tales como redes neuronales, máquinas de soporte vectorial, modelos de mixturas de gaussianas, árboles de decisión u otras en base al análisis exploratorio y visual previo de los datos."
+    b: "Se han ensayado los modelos diseñados, programando código para entrenarlos, realizando experimentos que permitan ver qué combinaciones de parámetros de configuración conducen a mejores resultados."
+    c: "Se han identificado combinaciones de parámetros, tales como coeficiente de aprendizaje para las redes neuronales (learning rate), número de capas, número de neuronas en cada capa, tipos de activación que hay que utilizar en las capas ocultas, número de grupos (clusters) para el algoritmo k means y número de árboles que hay que generar en el caso de random forests."
+    d: "Se han seleccionado las métricas que hay que utilizar para evaluar modelos, teniendo en cuenta las técnicas que se van a aplicar y el problema que hay que resolver."
+    e: "Se han identificado las métricas, tales como: – Desviación porcentual entre valores predichos y reales en problemas de regresión como la predicción del volumen de ventas semanal por producto. – Ratio de falsos positivos y la de falsos negativos para un problema de clasificación. – Otras métricas relacionadas con las ratios anteriores como accuracy, precision, recall o sensitivity, specificity, y área bajo la curva ROC (Receiver Operating Characteristic)."
+    f: "Se han evaluado los modelos diseñados en base a las métricas seleccionadas, decidiendo, bien la creación de nuevos modelos desde cero, bien el rediseño de modelos anteriores."
+    g: "Se han incluido comentarios en el código escrito, detallando el papel que juega una variable, describiendo las funciones y algoritmos para ser reutilizado en otros problemas similares."
+    h: "Se ha generado la documentación, detallando los modelos diseñados con todas sus variantes."
+RA5:
+  titulo: "Evalúa los modelos diseñados, definiendo un subconjunto de test, cuando el conjunto de datos no lo tuviera previamente definido y creando nuevas particiones de validación y entrenamiento una vez separado el subconjunto de test."
+  ce:
+    a: "Se ha dividido el conjunto de datos en dos subconjuntos, entrenamiento y test, usando las muestras del subconjunto de test solamente para evaluar el modelo y respetando que el subconjunto de test represente un porcentaje del conjunto de datos completo entre el 10 por ciento y el 30 por ciento."
+    b: "Se ha vuelto a dividir en dos nuevos subconjuntos: de entrenamiento propiamente dicho y de validación, escogiendo las muestras de manera aleatoria, pero conservando la misma distribución de clases."
+    c: "Se ha llevado a cabo la validación cruzada de los modelos, generando distintas particiones de entrenamiento y validación, repitiendo el proceso completo de entrenamiento y evaluación del modelo por cada una de las particiones."
+    d: "Se ha decidido en qué iteración del entrenamiento se guarda la versión del modelo para ser evaluado con el subconjunto de test."
+    e: "Se ha evaluado con el subconjunto de test cada modelo entrenado y validado con cada partición, mostrando la media aritmética, la varianza u otra medida de las métricas elegidas para evaluar los modelos a partir de las particiones creadas."
+    f: "Se ha creado un informe de la evaluación, basándose en la documentación previa de los modelos diseñados, gráficas y tablas que muestran las métricas elegidas, para comparar el rendimiento y la robustez de cada modelo y sus variantes."

@@ -1,0 +1,84 @@
+{
+ "paginas": {
+  "ud01-correlaciones/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El queso y las sábanas",
+    "texto": "La web Spurious Correlations de Tyler Vigen colecciona correlaciones altísimas entre cosas que no tienen nada que ver, como el consumo de queso por persona y las muertes por enredarse en las sábanas en Estados Unidos. Con suficientes variables, siempre aparecen parejas que se mueven juntas por casualidad.",
+    "fuente": "Tyler Vigen · Spurious Correlations",
+    "url": "https://www.tylervigen.com/spurious-correlations"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El asma que «protegía» de la neumonía",
+    "texto": "En un estudio de los años 90 sobre riesgo de muerte por neumonía, un modelo aprendió que los pacientes con asma tenían menos riesgo. Era una correlación real en los datos, pero se debía a que a los asmáticos se les ingresaba directamente en cuidados intensivos. Rich Caruana lo contó en 2015 como ejemplo de por qué hay que entender las relaciones antes de usar un modelo.",
+    "fuente": "Caruana et al. · Intelligible Models for HealthCare (KDD 2015)",
+    "url": "https://dl.acm.org/doi/10.1145/2783258.2788613"
+   }
+  ],
+  "ud02-reduccion-dimension/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "PCA tiene más de cien años",
+    "texto": "El análisis de componentes principales lo propuso Karl Pearson en 1901 en un artículo sobre las líneas y planos que mejor se ajustan a un conjunto de puntos, y Harold Hotelling le dio su forma moderna en 1933. Es una de las técnicas de aprendizaje automático más antiguas que se siguen usando a diario.",
+    "fuente": "Wikipedia · Análisis de componentes principales",
+    "url": "https://es.wikipedia.org/wiki/An%C3%A1lisis_de_componentes_principales"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Caras hechas de componentes",
+    "texto": "En 1991 Matthew Turk y Alex Pentland, del MIT, aplicaron PCA a fotos de caras: cada cara se podía describir como una combinación de unas pocas «caras propias» (eigenfaces). Fue uno de los primeros sistemas de reconocimiento facial que funcionaban de forma automática.",
+    "fuente": "Wikipedia · Eigenface",
+    "url": "https://en.wikipedia.org/wiki/Eigenface"
+   }
+  ],
+  "ud03-visualizar/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un gráfico que cambió los hospitales",
+    "texto": "Florence Nightingale presentó en 1858 unos diagramas de áreas polares que mostraban que en la guerra de Crimea morían muchos más soldados por enfermedades evitables en los hospitales que por las heridas de batalla. Sus gráficos ayudaron a convencer al gobierno británico de reformar la sanidad militar.",
+    "fuente": "Wikipedia · Florence Nightingale",
+    "url": "https://es.wikipedia.org/wiki/Florence_Nightingale"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Los gráficos de la víspera del Challenger",
+    "texto": "La noche antes del lanzamiento del transbordador Challenger, en enero de 1986, los ingenieros discutieron si el frío afectaba a las juntas de los cohetes. Los gráficos que se presentaron no mostraban con claridad la relación entre temperatura y daños. Edward Tufte lo analizó después como ejemplo de cómo una mala representación puede ocultar una correlación decisiva.",
+    "fuente": "Wikipedia · Desastre del Challenger",
+    "url": "https://es.wikipedia.org/wiki/Desastre_del_transbordador_espacial_Challenger"
+   }
+  ],
+  "ud04-disenar-modelos/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "No hay almuerzo gratis",
+    "texto": "El teorema «No free lunch», de David Wolpert, demuestra que, promediado sobre todos los problemas posibles, ningún algoritmo de aprendizaje es mejor que otro. En la práctica significa que no existe el mejor modelo: hay que ensayar varios con los datos de cada problema.",
+    "fuente": "Wikipedia · No free lunch theorem",
+    "url": "https://en.wikipedia.org/wiki/No_free_lunch_theorem"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El algoritmo que compraba casas demasiado caras",
+    "texto": "En noviembre de 2021 la inmobiliaria Zillow cerró su negocio de compra de viviendas, Zillow Offers, y anunció el despido de alrededor de una cuarta parte de su plantilla. Su modelo de precios había llevado a comprar miles de casas por más de lo que después podía venderlas.",
+    "fuente": "CNBC · Zillow to close home-buying business",
+    "url": "https://www.cnbc.com/2021/11/02/zillow-shares-plunge-after-announcing-it-will-close-home-buying-business.html"
+   }
+  ],
+  "ud05-evaluar-modelos/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La curva ROC viene del radar",
+    "texto": "La curva ROC (Receiver Operating Characteristic) nació en la Segunda Guerra Mundial para medir lo bien que los operadores de radar distinguían los aviones enemigos del ruido. Después pasó a la medicina y la psicología y hoy es una de las métricas más usadas en clasificación.",
+    "fuente": "Wikipedia · Curva ROC",
+    "url": "https://es.wikipedia.org/wiki/Curva_ROC"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Google Flu Trends se pasó de largo",
+    "texto": "Google Flu Trends estimaba la gripe a partir de las búsquedas. En la temporada 2012-2013 llegó a pronosticar aproximadamente el doble de consultas médicas por gripe de las que registraron los centros de control de enfermedades de Estados Unidos. Un estudio en Science de 2014 lo atribuyó, entre otras cosas, al sobreajuste y a no revisar el modelo con datos nuevos.",
+    "fuente": "Lazer et al. · The Parable of Google Flu (Science, 2014)",
+    "url": "https://www.science.org/doi/10.1126/science.1248506"
+   }
+  ]
+ }
+}

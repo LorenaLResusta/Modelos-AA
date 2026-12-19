@@ -1,0 +1,69 @@
+# Sitio Hugo de los apuntes de Diseño y evaluación de modelos basados en aprendizaje automático (5134) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Modelos-AA/"
+locale = "es-es"
+title = "Diseño y evaluación de modelos · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5134 Diseño y evaluación de modelos basados en aprendizaje automático · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "scikit-learn · Guía de usuario"
+    url = "https://scikit-learn.org/stable/user_guide.html"
+    weight = 10
+  [[menu.after]]
+    name = "scikit-learn · Evaluación de modelos"
+    url = "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    weight = 20
+  [[menu.after]]
+    name = "seaborn · Tutorial"
+    url = "https://seaborn.pydata.org/tutorial.html"
+    weight = 30
+  [[menu.after]]
+    name = "Google · Curso intensivo de aprendizaje automático"
+    url = "https://developers.google.com/machine-learning/crash-course?hl=es-419"
+    weight = 40
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]

@@ -1,0 +1,207 @@
+{
+ "objetivo": {
+  "t": "Variable objetivo",
+  "d": "Variable que se quiere predecir (también variable de salida o etiqueta), como los viajes de la próxima hora. Las demás son las variables de entrada.",
+  "s": "1.1"
+ },
+ "correlacion": {
+  "t": "Correlación",
+  "d": "Medida de la relación entre dos variables. Pearson mide la relación lineal entre −1 y 1; Spearman, cualquier relación creciente o decreciente. Correlación no implica causalidad.",
+  "s": "1.2"
+ },
+ "informacion_mutua": {
+  "t": "Información mutua",
+  "d": "Medida de cuánto se reduce la incertidumbre sobre una variable al conocer otra. Detecta cualquier tipo de relación, también no lineal y no monótona; vale 0 si son independientes.",
+  "s": "1.3"
+ },
+ "permutacion": {
+  "t": "Importancia por permutación",
+  "d": "Pérdida de rendimiento de un modelo cuando se desordenan al azar los valores de una variable. Cuanto más empeora, más depende el modelo de esa variable.",
+  "s": "1.3"
+ },
+ "one_hot": {
+  "t": "Codificación one-hot",
+  "d": "Representación de una variable categórica como un mapa de bits: tantas columnas de ceros y unos como categorías, con un 1 en la de la categoría de cada fila.",
+  "s": "1.4"
+ },
+ "transformacion": {
+  "t": "Transformación de una variable",
+  "d": "Función que se aplica a todos los valores de una variable para cambiar su escala o su distribución: logaritmo, raíz, Box-Cox, Yeo-Johnson, estandarización.",
+  "s": "1.5"
+ },
+ "maldicion": {
+  "t": "Maldición de la dimensión",
+  "d": "Conjunto de problemas que aparecen con muchas variables: los datos se dispersan, las distancias pierden sentido y hacen falta muchos más ejemplos para aprender.",
+  "s": "2.1"
+ },
+ "latente": {
+  "t": "Variable latente",
+  "d": "Variable que no se mide directamente sino que se obtiene combinando otras y resume la información de varias, como cada componente de un PCA o el código de un autocodificador.",
+  "s": "2.1"
+ },
+ "pca": {
+  "t": "Análisis de componentes principales (PCA)",
+  "d": "Técnica lineal que transforma las variables en otras nuevas, incorreladas y ordenadas por la varianza que explican, para quedarse con las primeras.",
+  "s": "2.2"
+ },
+ "varianza_explicada": {
+  "t": "Varianza explicada",
+  "d": "Proporción de la variabilidad total de los datos que recoge cada componente de un PCA. Se usa para decidir cuántos componentes conservar.",
+  "s": "2.2"
+ },
+ "tsne": {
+  "t": "t-SNE",
+  "d": "Técnica no lineal de reducción a 2 o 3 dimensiones para visualizar, que coloca juntos los puntos que eran vecinos. No conserva distancias globales y no sirve para transformar datos nuevos.",
+  "s": "2.3"
+ },
+ "autocodificador": {
+  "t": "Autocodificador",
+  "d": "Red neuronal que aprende a reconstruir su propia entrada pasando por una capa estrecha; esa capa central es una representación comprimida (latente) de los datos.",
+  "s": "2.4"
+ },
+ "regresion": {
+  "t": "Regresión",
+  "d": "Problema de aprendizaje supervisado en el que se predice un valor numérico, como el número de viajes.",
+  "s": "4.1"
+ },
+ "clasificacion": {
+  "t": "Clasificación",
+  "d": "Problema de aprendizaje supervisado en el que se predice una categoría, como si la estación se quedará vacía o no.",
+  "s": "4.1"
+ },
+ "agrupamiento": {
+  "t": "Agrupamiento (clustering)",
+  "d": "Problema de aprendizaje no supervisado en el que se reúnen los ejemplos parecidos en grupos sin etiquetas previas.",
+  "s": "4.1"
+ },
+ "linea_base": {
+  "t": "Línea base",
+  "d": "Modelo muy sencillo (la media, la clase mayoritaria, el valor de la semana pasada) con el que se compara cualquier modelo: si no lo mejora, no sirve.",
+  "s": "4.1"
+ },
+ "arbol": {
+  "t": "Árbol de decisión",
+  "d": "Modelo que divide los datos con preguntas sucesivas sobre las variables (¿llueve?, ¿es hora punta?) hasta llegar a una predicción en cada hoja.",
+  "s": "4.2"
+ },
+ "bosque": {
+  "t": "Bosque aleatorio",
+  "d": "Conjunto de muchos árboles de decisión entrenados con muestras y variables distintas, cuyas predicciones se promedian o se votan.",
+  "s": "4.2"
+ },
+ "svm": {
+  "t": "Máquina de soporte vectorial (SVM)",
+  "d": "Modelo que busca la frontera que separa las clases con el mayor margen posible; con funciones núcleo puede trazar fronteras no lineales.",
+  "s": "4.3"
+ },
+ "gmm": {
+  "t": "Modelo de mezcla de gaussianas",
+  "d": "Modelo que supone que los datos proceden de varias distribuciones normales mezcladas y estima la probabilidad de que cada ejemplo pertenezca a cada una.",
+  "s": "4.4"
+ },
+ "kmeans": {
+  "t": "K-medias",
+  "d": "Algoritmo de agrupamiento que reparte los ejemplos en k grupos asignando cada uno al centro más cercano y recalculando los centros hasta que no cambian.",
+  "s": "4.4"
+ },
+ "red_neuronal": {
+  "t": "Red neuronal",
+  "d": "Modelo formado por capas de neuronas artificiales: cada una combina sus entradas con unos pesos y aplica una función de activación. Se entrena ajustando los pesos para reducir el error.",
+  "s": "4.5"
+ },
+ "activacion": {
+  "t": "Función de activación",
+  "d": "Función no lineal que aplica cada neurona a la combinación de sus entradas, como ReLU, tanh o la sigmoide. Sin ella, una red sería un modelo lineal.",
+  "s": "4.5"
+ },
+ "tasa_aprendizaje": {
+  "t": "Tasa de aprendizaje",
+  "d": "Hiperparámetro que fija el tamaño de cada paso al ajustar los pesos de una red (learning rate). Muy alta, el entrenamiento no converge; muy baja, tarda muchísimo.",
+  "s": "4.5"
+ },
+ "epoca": {
+  "t": "Época",
+  "d": "Pasada completa de todos los ejemplos de entrenamiento por una red neuronal. El entrenamiento dura varias épocas.",
+  "s": "4.5"
+ },
+ "hiperparametro": {
+  "t": "Hiperparámetro",
+  "d": "Parámetro de configuración de un modelo que no se aprende de los datos sino que se fija antes de entrenar: número de árboles, profundidad, k, tasa de aprendizaje.",
+  "s": "4.1"
+ },
+ "rejilla": {
+  "t": "Búsqueda en rejilla",
+  "d": "Experimento que entrena y valida el modelo con todas las combinaciones de una lista de valores de hiperparámetros. La búsqueda aleatoria prueba solo combinaciones al azar.",
+  "s": "4.7"
+ },
+ "sobreajuste": {
+  "t": "Sobreajuste",
+  "d": "Situación en la que un modelo aprende de memoria los datos de entrenamiento, incluido su ruido, y falla con datos nuevos. Su contrario es el subajuste: un modelo demasiado simple.",
+  "s": "1.6"
+ },
+ "metrica": {
+  "t": "Métrica",
+  "d": "Medida numérica de lo bien que funciona un modelo, elegida según el problema: error absoluto medio, exhaustividad, área bajo la curva ROC, silueta…",
+  "s": "4.8"
+ },
+ "mae": {
+  "t": "Error absoluto medio (MAE)",
+  "d": "Media de las diferencias en valor absoluto entre lo predicho y lo real, en las unidades de la variable (viajes).",
+  "s": "4.8"
+ },
+ "mape": {
+  "t": "Error porcentual absoluto medio (MAPE)",
+  "d": "Media de las desviaciones porcentuales entre lo predicho y lo real. Es fácil de explicar, pero no se puede calcular cuando el valor real es 0.",
+  "s": "4.8"
+ },
+ "confusion": {
+  "t": "Matriz de confusión",
+  "d": "Tabla que cruza las clases reales con las predichas y cuenta verdaderos positivos, falsos positivos, falsos negativos y verdaderos negativos.",
+  "s": "4.8"
+ },
+ "precision": {
+  "t": "Precisión",
+  "d": "De los casos que el modelo predice como positivos, proporción que realmente lo son: VP / (VP + FP).",
+  "s": "4.8"
+ },
+ "exhaustividad": {
+  "t": "Exhaustividad (sensibilidad)",
+  "d": "De los casos realmente positivos, proporción que el modelo detecta (recall o sensitivity): VP / (VP + FN).",
+  "s": "4.8"
+ },
+ "especificidad": {
+  "t": "Especificidad",
+  "d": "De los casos realmente negativos, proporción que el modelo identifica como negativos: VN / (VN + FP). Su complemento es la tasa de falsos positivos.",
+  "s": "4.8"
+ },
+ "roc": {
+  "t": "Curva ROC y AUC",
+  "d": "Gráfica de la tasa de verdaderos positivos frente a la de falsos positivos para todos los umbrales de decisión. El área bajo la curva (AUC) va de 0,5 (azar) a 1 (perfecto).",
+  "s": "4.8"
+ },
+ "silueta": {
+  "t": "Coeficiente de silueta",
+  "d": "Métrica de agrupamiento entre −1 y 1 que compara lo cerca que está cada ejemplo de su grupo con lo cerca que está del grupo vecino.",
+  "s": "4.4"
+ },
+ "test": {
+  "t": "Subconjunto de test",
+  "d": "Parte del conjunto de datos, entre el 10 y el 30 %, que se separa al principio y solo se usa al final para evaluar el modelo elegido.",
+  "s": "5.1"
+ },
+ "validacion_cruzada": {
+  "t": "Validación cruzada",
+  "d": "Técnica que divide el entrenamiento en k partes, entrena k veces dejando cada vez una fuera para validar y da la media y la variabilidad de la métrica.",
+  "s": "5.3"
+ },
+ "parada_temprana": {
+  "t": "Parada temprana",
+  "d": "Técnica que detiene el entrenamiento iterativo cuando la métrica de validación deja de mejorar y conserva la versión del modelo de la mejor iteración.",
+  "s": "5.4"
+ },
+ "curva_aprendizaje": {
+  "t": "Curva de aprendizaje",
+  "d": "Gráfica de la métrica de entrenamiento y de validación según avanzan las iteraciones o crece el número de ejemplos. Muestra el sobreajuste y el subajuste.",
+  "s": "5.4"
+ }
+}
