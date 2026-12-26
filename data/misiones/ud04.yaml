@@ -1,0 +1,46 @@
+quiz:
+- q: "¿Qué ventaja tiene un bosque aleatorio sobre un solo árbol?"
+  o: ["Es más estable: muchos árboles votan", "Es más fácil de leer", "Es más pequeño", "No necesita datos"]
+  e: "A cambio, cuesta más explicarlo."
+  ref: "2-árboles-de-decisión-y-bosques-aleatorios"
+- q: "¿Qué busca una máquina de soporte vectorial?"
+  o: ["El margen más ancho entre clases", "Los grupos", "La media", "El árbol más corto"]
+  e: "Con un núcleo puede trazar fronteras curvas."
+  ref: "3-máquinas-de-soporte-vectorial"
+- q: "¿Qué da una mezcla de gaussianas que no da k-medias?"
+  o: ["La probabilidad de pertenecer a cada grupo", "Más velocidad siempre", "Etiquetas", "Un árbol"]
+  e: "Útil cuando los grupos se tocan."
+  ref: "4-k-medias-y-mezclas-de-gaussianas"
+- q: "¿Qué es un hiperparámetro?"
+  o: ["Un ajuste que eliges antes de entrenar", "Un peso que aprende", "Un error", "Una variable de entrada"]
+  e: "La profundidad del árbol, por ejemplo."
+  ref: "7-ensayar-experimentos-con-hiperparámetros"
+- q: "No quieres perder ninguna estación que se vaya a vaciar. ¿Qué métrica cuidas?"
+  o: ["La exhaustividad (recall)", "La exactitud", "El tiempo", "El número de árboles"]
+  e: "Aunque haya alguna falsa alarma."
+  ref: "8-elegir-las-métricas"
+- q: "Tu modelo es peor que repetir el valor de ayer. ¿Qué haces?"
+  o: ["Revisar datos y variables antes de complicarlo", "Publicarlo", "Cambiar el test", "Ocultar la línea base"]
+  e: "La línea base te ha ahorrado un disgusto."
+  ref: "9-evaluar-y-decidir-rediseñar-o-empezar-de-cero"
+- q: "¿Qué comentario es útil en el código?"
+  o: ["El que explica por qué se eligió ese valor", "«Suma 1 a x»", "El nombre del autor en cada línea", "Ninguno"]
+  e: "Lo que hace ya lo dice el código."
+  ref: "10-código-comentado-y-documentación"
+parejas:
+- ["Línea base", "Lo mínimo que hay que superar"]
+- ["MAE", "Error medio en las mismas unidades"]
+- ["F1", "Equilibra precisión y recall"]
+- ["`max_depth`", "Límite de profundidad"]
+- ["Búsqueda en rejilla", "Prueba combinaciones"]
+- ["AUC", "Capacidad de ordenar positivos y negativos"]
+caza:
+  titulo: "Cuaderno de ensayos con tres errores"
+  lineas:
+  - ["Ensayo 1 · línea base (misma hora de ayer) · MAE 2,9"]
+  - ["Ensayo 2 · árbol, profundidad 5 · MAE validación 2,4"]
+  - ["Ensayo 3 · árbol sin límite · MAE entrenamiento 0,1 · elegido por ser el mejor", "Es el error de entrenamiento: ha memorizado. Se elige con la validación."]
+  - ["Ensayo 4 · bosque, 300 árboles · MAE validación 1,9"]
+  - ["Ensayo 5 · bosque, con cambios varios", "No se puede repetir. Hay que apuntar cada valor y la semilla."]
+  - ["Ensayo 6 · 40 combinaciones comparadas en el test", "El test se gasta al usarlo para elegir. Se compara en validación."]
+  - ["Decisión: bosque con 300 árboles, una sola prueba en el test"]

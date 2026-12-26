@@ -13,5 +13,6 @@ Muchas variables no siempre es mejor: ocupan, ralentizan y confunden a algunos m
 |---|---|
 | [Teoría](/ud02-reduccion-dimension/ud02-teoria/) | Maldición de la dimensión, variables latentes, PCA, varianza explicada, t-SNE, autocodificadores, copia transformada, transformación en la canalización, documentar parámetros (5 h) |
 | [Prácticas](/ud02-reduccion-dimension/ud02-practicas/) | PCA paso a paso, t-SNE, autocodificador, reducción dentro de la canalización, documentación y tarea del proyecto (9 h) |
+| [Juego](/ud02-reduccion-dimension/ud02-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (5 h de teoría y 9 h de prácticas).

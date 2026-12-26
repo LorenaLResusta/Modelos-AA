@@ -13,5 +13,6 @@ Antes de diseñar un modelo hay que saber **qué variables explican la que quere
 |---|---|
 | [Teoría](/ud01-correlaciones/ud01-teoria/) | Variables de entrada y objetivo, Pearson, Spearman, información mutua, importancia por permutación, codificación, transformaciones, selección de variables, documento de variables (6 h) |
 | [Prácticas](/ud01-correlaciones/ud01-practicas/) | Matriz de correlaciones, relaciones no lineales, codificar y transformar, seleccionar variables y tarea del proyecto (8 h) |
+| [Juego](/ud01-correlaciones/ud01-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (6 h de teoría y 8 h de prácticas).

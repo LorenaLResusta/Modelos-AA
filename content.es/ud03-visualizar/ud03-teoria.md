@@ -140,6 +140,9 @@ Un gráfico mal hecho puede ocultar una relación o inventar una que no existe. 
 - **Misma escala** al comparar gráficos lado a lado (`sharey=True`).
 - **Honestidad**: no recortar ejes ni periodos para exagerar un efecto, y mostrar la incertidumbre (intervalos, número de datos) cuando la hay.
 
+> [!TIP]
+> **La prueba de los cinco segundos.** Enseña el gráfico a alguien cinco segundos y tápalo. ¿Qué recuerda? Si no es tu mensaje, simplifica.
+
 {{< practicas "3.4" >}}
 
 ## 5. El informe de gráficas
@@ -196,3 +199,6 @@ Herramientas que convierten Markdown en diapositivas, para no copiar y pegar gr�
   answer: 1
   explain: "Por eso se seleccionan pocas ideas y se plantean preguntas."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-visualizar/ud03-juego/): quiz, parejas y caza de errores.

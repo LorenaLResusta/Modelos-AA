@@ -180,6 +180,9 @@ resultados.to_csv("informes/experimentos/bosque.csv", index=False)
 
 Todo experimento se **registra**: modelo, hiperparámetros, variables, datos usados, métrica en entrenamiento y validación, tiempo y fecha. Basta con un CSV o con `cv_results_`; en proyectos grandes se usan herramientas como MLflow, que verás en [Explotación de servicios de procesamiento y analítica](https://lorenalresusta.github.io/Analitica-Datos/). Sin registro no se puede saber qué combinación dio aquel buen resultado de hace una semana.
 
+> [!TIP]
+> **Cambia una cosa cada vez.** Si cambias tres hiperparámetros y mejora, no sabrás cuál ha sido.
+
 {{< practicas "4.7" >}}
 
 ## 8. Elegir las métricas
@@ -318,3 +321,6 @@ Y cada modelo se documenta en una **ficha del modelo** (*model card*, propuesta 
   answer: 1
   explain: "Ha memorizado el entrenamiento: hay que simplificarlo o regularizarlo."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-disenar-modelos/ud04-juego/): quiz, parejas y caza de errores.

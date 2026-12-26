@@ -13,5 +13,6 @@ Un modelo solo vale lo que acierta con **datos que no ha visto**. Separas un tes
 |---|---|
 | [Teoría](/ud05-evaluar-modelos/ud05-teoria/) | Test entre el 10 y el 30 %, entrenamiento y validación estratificados, validación cruzada, curvas de aprendizaje, parada temprana, guardar el modelo, media y varianza, comparar modelos, informe de evaluación (6 h) |
 | [Prácticas](/ud05-evaluar-modelos/ud05-practicas/) | Particiones, validación cruzada, parada temprana, evaluación final con test, comparación de robustez y tarea del proyecto (8 h) |
+| [Juego](/ud05-evaluar-modelos/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 14 horas (6 h de teoría y 8 h de prácticas).
