@@ -277,3 +277,6 @@ Lo mismo para cada técnica probada (t-SNE con su perplejidad, el autocodificado
   answer: 1
   explain: "Así la reducción se aprende siempre con los datos de entrenamiento de cada partición."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-reduccion-dimension/ud02-juego/): quiz, parejas y caza de errores.

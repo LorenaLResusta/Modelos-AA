@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué gráfico usas para ver cómo cambia la demanda a lo largo del día?"
+  o: ["De líneas", "Circular", "De caja", "Radar"]
+  e: "El tiempo va siempre en el eje horizontal."
+  ref: "1-un-gráfico-para-cada-pregunta"
+- q: "¿Qué error tiene un gráfico de barras que empieza en 90?"
+  o: ["Exagera las diferencias", "Ninguno", "Ocupa más", "Se ve mejor"]
+  e: "Las barras empiezan en cero."
+  ref: "4-buenas-prácticas"
+- q: "¿Qué gráfico compara la distribución de cinco barrios?"
+  o: ["Diagramas de caja uno al lado de otro", "Cinco circulares", "Una línea", "Un mapa sin leyenda"]
+  e: "Se ven mediana, dispersión y atípicos."
+  ref: "1-un-gráfico-para-cada-pregunta"
+- q: "Alguien no distingue el rojo del verde. ¿Qué haces?"
+  o: ["Usar una paleta accesible y también formas o etiquetas", "Nada", "Usar más rojo", "Quitar la leyenda"]
+  e: "Le pasa a cerca de 1 de cada 12 hombres."
+  ref: "4-buenas-prácticas"
+- q: "Tras aplicar el logaritmo, ¿cómo compruebas que ha servido?"
+  o: ["Comparando el histograma antes y después", "No se puede", "Con un circular", "Por intuición"]
+  e: "También ayuda un gráfico Q-Q."
+  ref: "3-verificar-transformaciones-y-reducciones"
+- q: "¿Qué título es mejor?"
+  o: ["«La lluvia reduce los viajes un 40 %»", "«Gráfico 3»", "«Datos»", "«Lluvia y viajes 2026 v2»"]
+  e: "Di la conclusión. El gráfico la demuestra."
+  ref: "5-el-informe-de-gráficas"
+- q: "¿Cuántas ideas lleva cada diapositiva?"
+  o: ["Una", "Todas", "Diez", "Ninguna"]
+  e: "Si hay dos, haz dos diapositivas."
+  ref: "6-presentar-al-equipo"
+parejas:
+- ["Histograma", "Distribución de una variable"]
+- ["Dispersión", "Relación entre dos variables"]
+- ["Mapa de calor", "Tabla con colores"]
+- ["Q-Q", "¿Se parece a una normal?"]
+- ["Caja", "Compara grupos"]
+- ["Leyenda", "Qué significa cada color"]
+caza:
+  titulo: "Informe de gráficas con tres errores"
+  lineas:
+  - ["1. Histograma de minutos por viaje, con unidades en el eje."]
+  - ["2. Dispersión de temperatura y viajes, con puntos transparentes."]
+  - ["3. Circular en 3D con 40 estaciones.", "Ilegible. Barras ordenadas con las diez primeras."]
+  - ["4. Línea de viajes por hora, con laborables y festivos."]
+  - ["5. Dos ejes verticales con escalas elegidas para que las líneas coincidan.", "Sugiere una relación que quizá no existe. Mejor dos gráficos."]
+  - ["6. Mapa de calor de correlaciones con el cero en blanco."]
+  - ["7. Se descarta el gráfico que contradice la conclusión.", "Hay que enseñarlo y explicarlo. Ocultarlo es engañar."]
+  - ["8. Cada gráfica lleva una frase con lo que se aprende."]

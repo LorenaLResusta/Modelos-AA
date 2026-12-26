@@ -44,6 +44,9 @@ X_test.assign(y=y_test).to_parquet("datos/modelo/vaciado_test.parquet")   # se g
 
 En el problema de la demanda, que es temporal, el test son los dos últimos meses del año (noviembre y diciembre), aproximadamente el 17 % de las horas: así se evalúa como se usará, prediciendo el futuro con el pasado.
 
+> [!WARNING]
+> **Error típico:** mirar el test «solo un momento» y ajustar. Desde ese instante ya no es un test. Si te pasa, aparta datos nuevos.
+
 {{< practicas "5.1" >}}
 
 ## 2. Entrenamiento y validación
@@ -238,3 +241,6 @@ La evaluación termina en un **informe** que se apoya en la documentación previ
   answer: 1
   explain: "Una diferencia menor que la dispersión no es una ventaja real."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud05-evaluar-modelos/ud05-juego/): quiz, parejas y caza de errores.

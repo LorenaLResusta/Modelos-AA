@@ -114,6 +114,9 @@ pasos:
     viaje: [{de: d, a: mo, t: "viento al azar", c: 1}, {de: mo, a: e, t: "igual", c: 3}]
 {{< /animacion >}}
 
+> [!TIP]
+> **Dibuja antes de calcular.** Hay datos con la misma media y la misma correlación que forman una recta, una curva o un dinosaurio. El número no lo dice, el gráfico sí.
+
 {{< practicas "1.3" >}}
 
 ## 4. Categorizar y codificar las variables
@@ -227,3 +230,6 @@ Todo lo anterior se recoge en un documento que el equipo usará para **tomar dec
   answer: 1
   explain: "Son redundantes; una de ellas basta y el modelo queda más simple."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-correlaciones/ud01-juego/): quiz, parejas y caza de errores.

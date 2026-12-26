@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Qué es la maldición de la dimensión?"
+  o: ["Con muchas variables los datos quedan muy dispersos", "Un virus", "Un error de Python", "Falta de memoria"]
+  e: "Cada variable nueva exige más ejemplos."
+  ref: "1-por-qué-reducir-la-dimensión"
+- q: "¿Qué es una componente principal?"
+  o: ["Una combinación de variables que recoge mucha variación", "La variable más importante", "Una fila", "Un grupo"]
+  e: "Las componentes no están relacionadas entre sí."
+  ref: "2-análisis-de-componentes-principales-pca"
+- q: "¿Qué se pierde al usar PCA?"
+  o: ["Parte de la información y la facilidad de interpretar", "Nada", "Las filas", "El orden"]
+  e: "«Componente 2» no le dice nada a un cliente."
+  ref: "2-análisis-de-componentes-principales-pca"
+- q: "¿Para qué sirve t-SNE?"
+  o: ["Para dibujar datos complejos en 2D", "Para predecir", "Para limpiar", "Para ordenar"]
+  e: "No lo uses como entrada de un modelo."
+  ref: "3-t-sne-mapas-para-mirar"
+- q: "¿Qué intenta un autocodificador?"
+  o: ["Reconstruir su entrada pasando por un cuello de botella", "Traducir", "Clasificar", "Ordenar"]
+  e: "Lo que cabe por el cuello es el resumen."
+  ref: "4-autocodificadores"
+- q: "¿Cómo eliges el número de componentes?"
+  o: ["Mirando la varianza acumulada y el resultado del modelo", "Siempre 2", "Siempre 10", "Al azar"]
+  e: "El «codo» de la gráfica da una pista."
+  ref: "2-análisis-de-componentes-principales-pca"
+- q: "¿Qué guardas del reductor ya entrenado?"
+  o: ["El objeto ajustado, para aplicarlo igual a datos nuevos", "Nada", "Una captura", "Solo el nombre"]
+  e: "Si lo vuelves a ajustar, las componentes cambian."
+  ref: "5-una-copia-del-conjunto-transformada"
+parejas:
+- ["Varianza explicada", "Información que conserva"]
+- ["Codificador", "Reduce"]
+- ["Decodificador", "Reconstruye"]
+- ["Perplejidad", "Vecinos que tiene en cuenta t-SNE"]
+- ["Pipeline", "Pasos en orden, sin fugas"]
+- ["Cargas", "Peso de cada variable en la componente"]
+caza:
+  titulo: "Reducción de la dimensión con tres errores"
+  lineas:
+  - ["X = df[columnas]"]
+  - ["pca = PCA(n_components=0.9)"]
+  - ["X_red = pca.fit_transform(X)", "Falta estandarizar antes: la variable con números más grandes dominaría."]
+  - ["print(pca.explained_variance_ratio_.cumsum())"]
+  - ["tsne = TSNE(n_components=2, random_state=0)"]
+  - ["mapa = tsne.fit_transform(X_escalado)"]
+  - ["# dos grupos el doble de lejos son el doble de distintos", "En t-SNE las distancias entre grupos no se interpretan."]
+  - ["modelo = make_pipeline(StandardScaler(), PCA(0.9), LogisticRegression())"]
+  - ["modelo.fit(X_tr, y_tr)"]
+  - ["nuevo = PCA(0.9).fit_transform(X_te)", "El test se transforma con el PCA ya ajustado, sin volver a ajustar."]

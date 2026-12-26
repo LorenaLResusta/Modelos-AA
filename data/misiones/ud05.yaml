@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Cuántas veces se usa el test?"
+  o: ["Una, al final", "En cada ensayo", "Cinco", "Las que haga falta"]
+  e: "Si lo miras muchas veces, acabas ajustando para él."
+  ref: "1-el-subconjunto-de-test"
+- q: "¿Qué hace la validación cruzada de 5 pliegues?"
+  o: ["Entrena 5 veces y valida cada vez con una parte distinta", "Usa 5 modelos distintos", "Divide en 5 clases", "Repite el test"]
+  e: "Da una media y una idea de cuánto varía."
+  ref: "3-validación-cruzada"
+- q: "¿Qué es la parada temprana?"
+  o: ["Dejar de entrenar cuando la validación ya no mejora", "Entrenar por la mañana", "Cancelar el proyecto", "Quitar capas"]
+  e: "Se guarda la mejor versión, no la última."
+  ref: "4-cuándo-parar-y-qué-versión-guardar"
+- q: "El modelo A da 0,90 ± 0,01 y el B, 0,91 ± 0,06. ¿Cuál es más fiable?"
+  o: ["El A: varía mucho menos", "El B, siempre", "Son idénticos", "Ninguno"]
+  e: "La media no lo es todo."
+  ref: "6-comparar-rendimiento-y-robustez"
+- q: "Hay varios viajes de la misma persona. ¿Cómo divides?"
+  o: ["Todos los de una persona en el mismo lado", "Al azar", "Por orden alfabético", "Por minutos"]
+  e: "Si no, el modelo reconoce a la persona."
+  ref: "2-entrenamiento-y-validación"
+- q: "¿Qué haces para probar la robustez?"
+  o: ["Evaluar con ruido, huecos o casos raros", "Repetir el mismo test", "Cambiar el color", "Nada"]
+  e: "En la realidad los sensores fallan."
+  ref: "6-comparar-rendimiento-y-robustez"
+- q: "¿Qué debe reconocer un buen informe?"
+  o: ["En qué casos falla el modelo", "Que es perfecto", "Solo los aciertos", "Nada"]
+  e: "Quien lo use tiene que saber cuándo no fiarse."
+  ref: "7-el-informe-de-evaluación"
+parejas:
+- ["Entrenamiento", "Aprende"]
+- ["Validación", "Elige"]
+- ["Test", "Comprueba al final"]
+- ["Estratificar", "Mantener la proporción de clases"]
+- ["TimeSeriesSplit", "Validar respetando el tiempo"]
+- ["Varianza", "Cuánto cambia entre pliegues"]
+caza:
+  titulo: "Evaluación con tres errores"
+  lineas:
+  - ["X_tr, X_te, y_tr, y_te = train_test_split("]
+  - ["    X, y, test_size=0.2, stratify=y, random_state=0)"]
+  - ["X_tr, y_tr = SMOTE().fit_resample(X_tr, y_tr)"]
+  - ["notas = cross_val_score(modelo, X_tr, y_tr, cv=5)", "Los ejemplos sintéticos acaban también en la validación. SMOTE va dentro del pipeline."]
+  - ["print(notas.mean(), notas.std())"]
+  - ["modelo.fit(X_tr, y_tr)"]
+  - ["print(\"Exactitud:\", modelo.score(X_te, y_te))", "Con solo un 8 % de positivos engaña. Se usa F1, recall o AUC."]
+  - ["# sale regular: pruebo otra semilla hasta que mejore", "Eso es elegir la suerte. Se informa del primer resultado."]
+  - ["joblib.dump(modelo, \"modelo.joblib\")"]

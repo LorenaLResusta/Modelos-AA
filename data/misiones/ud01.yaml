@@ -1,0 +1,50 @@
+quiz:
+- q: "Quieres predecir los viajes de la próxima hora. ¿Cuál es la variable objetivo?"
+  o: ["Los viajes de la próxima hora", "La hora", "La temperatura", "La estación"]
+  e: "Lo demás son variables de entrada."
+  ref: "1-variables-de-entrada-y-variable-objetivo"
+- q: "Pearson da 0,02. ¿Puedes descartar la variable?"
+  o: ["No: la relación puede no ser una recta", "Sí", "Solo los lunes", "Solo si hay nulos"]
+  e: "Dibuja antes de decidir."
+  ref: "3-relaciones-no-lineales"
+- q: "¿Qué mide Spearman?"
+  o: ["Si dos variables suben juntas, aunque no sea en línea recta", "La media", "El número de nulos", "La causa"]
+  e: "Trabaja con el orden de los valores."
+  ref: "2-correlaciones-lineales"
+- q: "¿Para qué se quita una de dos variables casi iguales?"
+  o: ["Para simplificar y poder interpretar el modelo", "Para tener más error", "Por estética", "Es obligatorio"]
+  e: "En modelos lineales, los coeficientes se vuelven inestables."
+  ref: "6-seleccionar-las-variables-más-explicativas"
+- q: "¿Qué codificación usas para «bajo, medio, alto»?"
+  o: ["Ordinal: 0, 1, 2", "One-hot obligatoria", "Aleatoria", "Ninguna"]
+  e: "Aquí el orden sí significa algo."
+  ref: "4-categorizar-y-codificar-las-variables"
+- q: "¿Qué debe explicar el documento de variables?"
+  o: ["Origen, significado, transformación y motivo de cada una", "Solo los nombres", "El código completo", "Nada"]
+  e: "Dentro de seis meses lo agradecerás."
+  ref: "7-el-documento-de-variables"
+- q: "¿Qué peligro hay en elegir variables mirando todos los datos?"
+  o: ["Fuga: el test influye en la elección", "Ninguno", "Que tarde más", "Que ocupe más"]
+  e: "La selección se hace solo con entrenamiento."
+  ref: "6-seleccionar-las-variables-más-explicativas"
+parejas:
+- ["Pearson", "Relación en línea recta"]
+- ["Spearman", "Relación creciente o decreciente"]
+- ["Información mutua", "Cualquier tipo de relación"]
+- ["`log1p`", "Reduce colas largas"]
+- ["Colinealidad", "Dos entradas casi iguales"]
+- ["Importancia por permutación", "Cuánto empeora al desordenar"]
+caza:
+  titulo: "Ficha de variables con tres errores"
+  lineas:
+  - ["Objetivo: viajes de la próxima hora por estación"]
+  - ["hora            0-23, codificada con seno y coseno"]
+  - ["dia_semana      one-hot"]
+  - ["lluvia_prevista mm, del pronóstico"]
+  - ["viajes_proxima  viajes de la próxima hora, como entrada", "Es el propio objetivo. Fuga total."]
+  - ["barrio          del 1 al 12, como número", "Inventa un orden. Se usa one-hot."]
+  - ["temperatura     grados, relación en forma de U"]
+  - ["viajes_ayer     misma hora del día anterior"]
+  - ["color_bici      quitada: aporta poco según la permutación"]
+  - ["festivo         0 o 1"]
+  - ["usuario_dni     por si sirve", "Es un dato personal que no hace falta."]
