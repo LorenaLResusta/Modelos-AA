@@ -63,6 +63,8 @@ print(y_tr.mean().round(4), y_va.mean().round(4), y_test.mean().round(4))   # pr
 
 En datos temporales, la validación va **después** del entrenamiento en el tiempo (en BiciTuria, septiembre y octubre), y en datos con grupos (personas, estaciones), cada grupo va entero a una sola partición.
 
+{{< ilustra id="ud06-ajuste" alt="Los mismos puntos con tres modelos. Una recta se queda corta, subajuste. Una curva suave sigue la tendencia. Una línea que pasa por todos los puntos ha memorizado el ruido, sobreajuste." pie="El del medio falla un poco aquí, pero acierta con datos nuevos." >}}
+
 {{< practicas "5.2" >}}
 
 ## 3. Validación cruzada
@@ -72,6 +74,8 @@ Una única partición de validación depende de la suerte: con otra semilla, el 
 1. El conjunto de entrenamiento (sin el test) se divide en *k* partes (pliegues), normalmente 5 o 10.
 2. Se entrena *k* veces: cada vez con *k* − 1 partes, validando con la que queda fuera.
 3. Se obtienen *k* valores de la métrica: su **media** estima el rendimiento y su **desviación** (o varianza), la **estabilidad**.
+
+{{< ilustra id="ud05-cruzada" alt="Validación cruzada de cinco partes. Se entrena cinco veces y cada vez una parte distinta hace de validación. La nota es la media de las cinco." pie="Cada parte valida una vez; la nota es la media." >}}
 
 | Variante | Cuándo | En scikit-learn |
 |---|---|---|
@@ -158,6 +162,8 @@ joblib.dump(mejor[1], "modelos/vaciado_red.joblib")       # se guarda la versió
 
 El modelo se guarda con `joblib` junto a la información necesaria para usarlo: variables de entrada, versión de scikit-learn, iteración elegida y métrica de validación. Un modelo guardado con una versión de scikit-learn puede no cargarse con otra.
 
+{{< ilustra id="ud05-epocas" alt="Error según las épocas. El de entrenamiento baja siempre. El de validación baja y a partir de un punto vuelve a subir: ahí empieza el sobreajuste y ahí conviene parar." pie="Donde la línea naranja empieza a subir, la red ya está memorizando." >}}
+
 {{< practicas "5.4" >}}
 
 ## 5. Evaluar con el test: media y varianza
@@ -196,6 +202,8 @@ for nombre, m in candidatos.items():
     filas += [{"modelo": nombre, "pliegue": i, "AUC": s} for i, s in enumerate(r["test_score"])]
 sns.boxplot(data=pd.DataFrame(filas), x="modelo", y="AUC")
 ```
+
+{{< ilustra id="ud05-robustez" alt="Dos modelos evaluados varias veces. El A tiene media 0,82 pero va de 0,70 a 0,94. El B tiene media 0,80 y va de 0,78 a 0,82. El B es más fiable." pie="A gana en la media, pero B no da sustos." >}}
 
 {{< practicas "5.6" >}}
 

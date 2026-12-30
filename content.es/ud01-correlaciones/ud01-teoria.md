@@ -62,6 +62,8 @@ Tres advertencias que hay que tener siempre presentes:
 - Con cientos de miles de filas, **cualquier** correlación por pequeña que sea sale estadísticamente significativa (valor p diminuto). Lo que importa es su **tamaño**.
 - Pearson es muy sensible a los **atípicos**: un puñado de valores extremos puede crear o esconder una correlación.
 
+{{< ilustra id="ud01-correlacion" alt="Tres nubes de puntos. Correlación cercana a más 1: suben juntas. Cercana a 0: sin forma. Cercana a menos 1: cuando una sube la otra baja." pie="El signo dice la dirección; el tamaño, lo juntos que están los puntos." >}}
+
 {{< practicas "1.2" >}}
 
 ## 3. Relaciones no lineales
@@ -136,6 +138,8 @@ barrios = ohe.fit_transform(tr[["barrio"]])        # columnas barrio_Ruzafa, bar
 
 Con la variable ya codificada se puede volver a medir su correlación con el objetivo: cada columna one-hot es una variable 0/1 y su correlación dice si estar en ese barrio aumenta o reduce la demanda.
 
+{{< ilustra id="ud01-onehot" alt="La columna tiempo con sol, lluvia y nubes se convierte en tres columnas de ceros y unos. Con 1, 2 y 3 el modelo creería que nubes es el triple que sol." pie="Una columna por valor: así no se inventa un orden que no existe." >}}
+
 {{< practicas "1.4" >}}
 
 ## 5. Transformaciones según la distribución
@@ -164,6 +168,8 @@ print(pd.DataFrame(p_t).skew())                      # la asimetría baja mucho
 Las transformaciones que **aprenden** de los datos (los parámetros de Box-Cox, la media de la estandarización) se ajustan solo con el entrenamiento. Y hay que **mirar el resultado**: un histograma antes y después dice más que cualquier número.
 
 Los árboles y los bosques no necesitan transformaciones monótonas (solo les importa el orden de los valores), pero las redes neuronales, las SVM, k-medias y los modelos lineales sí.
+
+{{< ilustra id="ud01-log" alt="A la izquierda, un histograma con casi todos los valores pequeños y una cola larga. A la derecha, los mismos datos tras el logaritmo: la forma queda simétrica." pie="El logaritmo encoge la cola y reparte los valores." >}}
 
 {{< practicas "1.5" >}}
 

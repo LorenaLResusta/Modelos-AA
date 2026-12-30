@@ -57,6 +57,8 @@ Buscar correlaciones lineales entre las variables de entrada y la variable objet
 
 {{< teoria "1.2" >}}
 
+{{< ilustra id="ud01-p-anscombe" alt="Dos nubes con la misma correlación. Una es una recta con ruido y la otra una curva. El número es igual y la forma no: hay que dibujar antes de decidir." pie="Mismo número y distinta forma: dibuja siempre antes de decidir." >}}
+
 #### Objetivo
 
 Buscar correlaciones no lineales aplicando técnicas de la estadística y del aprendizaje automático.

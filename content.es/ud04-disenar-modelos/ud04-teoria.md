@@ -66,6 +66,8 @@ Un **{{< g "bosque" "bosque aleatorio" >}}** entrena muchos árboles, cada uno c
 | `max_features` | variables consideradas en cada división | menos: árboles más distintos entre sí |
 | `learning_rate`, `max_iter` (potenciado) | tamaño de cada corrección y número de árboles | compensación entre los dos |
 
+{{< ilustra id="ud02-arbol" alt="Árbol de decisión para saber si habrá bicis libres. Primero pregunta si llueve: si sí, habrá bicis. Si no, pregunta si es hora punta: si sí, no habrá; si no, habrá." pie="Se empieza arriba y cada respuesta lleva a una rama." >}}
+
 {{< practicas "4.2" >}}
 
 ## 3. Máquinas de soporte vectorial
@@ -80,6 +82,8 @@ Una **{{< g "svm" "máquina de soporte vectorial" >}}** busca la frontera que se
 | `class_weight="balanced"` | da más peso a la clase minoritaria |
 
 Las SVM **necesitan variables escaladas** y son lentas con muchos ejemplos (su coste crece más que proporcionalmente): con cientos de miles de filas se usa una muestra, `LinearSVC` o se reserva para conjuntos medianos.
+
+{{< ilustra id="ud04-svm" alt="Máquina de soporte vectorial: entre las dos clases caben muchas rectas. Se elige la que deja el pasillo más ancho. Los puntos que tocan el borde son los vectores soporte." pie="Gana la recta con el pasillo más ancho. Los que tocan el borde la sujetan." >}}
 
 {{< practicas "4.3" >}}
 
@@ -102,6 +106,8 @@ for k in range(2, 9):
     gm = GaussianMixture(n_components=k, covariance_type="full", random_state=2026).fit(Z)
     print(k, round(silhouette_score(Z, km.labels_), 3), round(gm.bic(Z)))
 ```
+
+{{< ilustra id="ud04-kmedias" alt="k-medias en tres pasos. Uno, se ponen centros al azar. Dos, cada punto se va con el centro más cercano. Tres, el centro se mueve a la media de sus puntos. Se repite hasta que no cambia nada." pie="Asignar y mover, asignar y mover, hasta que nada cambia." >}}
 
 {{< practicas "4.4" >}}
 
@@ -238,6 +244,8 @@ pasos:
   - texto: "La **curva ROC** recoge todos los umbrales a la vez. El umbral final se elige según qué error cuesta más al servicio: ¿gente sin bici o furgonetas de más?"
     cambiar: {u: "¿Qué cuesta más?", m: "El umbral es una decisión de negocio"}
 {{< /animacion >}}
+
+{{< ilustra id="ud06-confusion" alt="Matriz de confusión de 100 avisos. 40 averías reales detectadas, 10 averías que se escaparon, 5 falsas alarmas y 45 sin avería bien descartadas. Precisión, 40 de 45. Exhaustividad, 40 de 50." pie="Lo verde son aciertos. Precisión mira la columna; exhaustividad, la fila." >}}
 
 {{< practicas "4.8" >}}
 
