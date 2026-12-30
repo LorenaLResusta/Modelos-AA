@@ -106,6 +106,8 @@ pasos:
     cambiar: {m: "De 2 dimensiones a 1"}
 {{< /animacion >}}
 
+{{< ilustra id="ud04-pca" alt="Nube de puntos alargada. El primer componente es la dirección en la que los puntos más se separan; el segundo, perpendicular, apenas aporta. Guardando solo el primero se pierde poco." pie="La flecha larga guarda casi toda la información." >}}
+
 {{< practicas "2.2" >}}
 
 ## 3. t-SNE: mapas para mirar
@@ -178,6 +180,8 @@ El **error de reconstrucción** es útil en sí mismo: las personas que el autoc
 | Transforma datos nuevos | sí | no | sí |
 | Interpretable | sí (cargas) | no | poco |
 | Coste | muy bajo | alto | medio o alto |
+
+{{< ilustra id="ud05-autocodificador" alt="Autocodificador: entran 8 números, se estrechan a 2 en el centro y se reconstruyen los 8. Si la copia sale parecida, esos 2 números resumen bien los datos." pie="Si con 2 números se reconstruyen los 8, esos 2 son un buen resumen." >}}
 
 {{< practicas "2.4" >}}
 
